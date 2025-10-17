@@ -1,0 +1,10 @@
+<div class="m-2 p-2 border border-2">
+    <h2>Parent component</h2>
+    Username to child <input type="text" [(ngModel)]="userName" class="m-2">
+
+    <p class="text-primary">Message from child: "{{ message }}"</p>
+
+    <p class="text-success">{{ messageFromService }}</p>
+
+    <app-child [userName]="userName" (parentMessage)="handleMessage($event)"></app-child>
+</div>

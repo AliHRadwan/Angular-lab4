@@ -1,0 +1,9 @@
+<div class="m-5 p-2 border border-2">
+    <h2>Child component</h2>
+    <p class="text-primary">Username from parent: "{{ userName }}"</p>
+
+    Message to parent <input type="text" [(ngModel)]="message">
+    <button (click)="sendMessage()">Send</button>
+
+    <p class="mt-3 text-success">{{ messageFromService }}</p>
+</div> 
